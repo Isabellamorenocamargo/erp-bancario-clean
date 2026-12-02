@@ -5,7 +5,7 @@ Taller final – Diseño de Software 2026-30 · Universidad del Norte
 Prototipo del ERP bancario diseñado en el Problema 1, construido con **Clean Architecture** y organizado según la
 **Arquitectura funcional del ERP** (9 dominios) de la especificación.
 
-- **Demo:** `https://<usuario>.github.io/<repositorio>/`
+- **Demo:** `https://isabellamorenocamargo.github.io/erp-bancario-clean/`
 - **Rama:** `prototipo-erp-bancario`
 - **Acceso de prueba:** se elige el usuario (actor), PIN `1234` y código MFA `000000`.
 
